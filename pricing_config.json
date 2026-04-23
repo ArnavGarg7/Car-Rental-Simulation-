@@ -1,0 +1,27 @@
+{
+  "strategy": "composite",
+  "strategies": {
+    "use_dynamic": true,
+    "use_tiered": true,
+    "use_surge": true
+  },
+  "dynamic_pricing": {
+    "low_demand_threshold": 0.3,
+    "high_demand_threshold": 0.8,
+    "max_multiplier": 1.5,
+    "min_multiplier": 0.85
+  },
+  "surge_pricing": {
+    "weekend_multiplier": 1.2,
+    "holiday_multiplier": 1.5,
+    "holidays": [5, 15, 25, 35]
+  },
+  "loyalty_tiers": {
+    "bronze_threshold": 3,
+    "bronze_discount": 0.05,
+    "silver_threshold": 7,
+    "silver_discount": 0.10,
+    "gold_threshold": 15,
+    "gold_discount": 0.15
+  }
+}

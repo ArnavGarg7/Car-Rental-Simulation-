@@ -1,0 +1,21 @@
+# Compiled output
+out/
+*.class
+
+# Large binary / archive
+lib/javafx.zip
+outfile
+
+# Simulation runtime output
+simulation_raw_output.txt
+simulation_results.json
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE files (optional — keep .idea for IntelliJ reproducibility)
+.vscode/
+
+# Logs
+*.log
